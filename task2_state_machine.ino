@@ -1,3 +1,8 @@
+/*
+SEDS BPHC Avionics Induction 2026-2027 - Task 2: Keeping Watch Over Odysseus
+Name: Pradyumna Pathak
+ID: 2025AAPS0291H
+*/
 
 #include <Wire.h>
 #include <Adafruit_LiquidCrystal.h>

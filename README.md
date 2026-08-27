@@ -1,7 +1,7 @@
 # SEDS BPHC Avionics Induction 2026-2027 — Athena's Intern
 
-Name: <Your Name>
-ID: <Your BITS ID>
+Name: Pradyumna Pathak
+ID: 2025AAPS0291H
 
 ## Task 1: Finding the Sea Floor
 

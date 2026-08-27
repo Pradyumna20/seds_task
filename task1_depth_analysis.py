@@ -1,7 +1,7 @@
 """
 SEDS BPHC Avionics Induction 2026-2027 - Task 1: Finding the Sea Floor
-Name: <Your Name>
-ID: <Your BITS ID>
+Name: Pradyumna Pathak
+ID: 2025AAPS0291H
 
 This program reads depth sensor readings from a CSV file, fixes any
 broken readings, smooths out sensor noise, and draws a graph that fills
